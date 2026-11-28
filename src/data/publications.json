@@ -455,17 +455,6 @@
     "url": "https://doi.org/10.1109/esscirc.2015.7313892"
   },
   {
-    "id": "prep-02",
-    "title": "NAND Flash Memory Circuit Design",
-    "details": "To be submitted to Advanced Science.",
-    "year": null,
-    "kind": "Journal",
-    "status": "In preparation",
-    "venue": "Advanced Science",
-    "citation": "\"NAND Flash Memory Circuit Design\", To be submitted to Advanced Science.",
-    "source": "lab"
-  },
-  {
     "id": "prep-03",
     "title": "Design Automation for NAND Flash Memory Circuits",
     "details": "To be submitted to the Design Automation Conference (DAC).",
