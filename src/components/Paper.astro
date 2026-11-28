@@ -1,8 +1,12 @@
 ---
 const { paper, featured=false, index=0 }=Astro.props;
+// Split details so names listed in paper.labAuthors (exact strings) can be underlined.
+const labNames=(paper.labAuthors||[]).filter(Boolean).sort((a,b)=>b.length-a.length);
+const esc=(t)=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const parts=labNames.length?paper.details.split(new RegExp(`(${labNames.map(esc).join('|')})`)):[paper.details];
 ---
 <article class:list={['paper',{'featured-paper':featured}]} data-paper data-year={paper.year||'unknown'} data-kind={paper.kind} data-search={`${paper.title} ${paper.details}`.toLowerCase()}>
   <div class="paper-index">{featured?String(index+1).padStart(2,'0'):paper.year||'—'}</div>
-  <div class="paper-main"><div class="paper-meta"><span>{paper.venue||paper.kind}</span><span>{paper.kind}</span>{paper.status!=='Published'&&<span class="status">{paper.status}</span>}</div><h3>{paper.url?<a class="paper-title-link" href={paper.url} target="_blank" rel="noopener noreferrer">{paper.title}</a>:paper.title}</h3><p>{paper.details}</p></div>
+  <div class="paper-main"><div class="paper-meta"><span>{paper.venue||paper.kind}</span><span>{paper.kind}</span>{paper.status!=='Published'&&<span class="status">{paper.status}</span>}</div><h3>{paper.url?<a class="paper-title-link" href={paper.url} target="_blank" rel="noopener noreferrer">{paper.title}</a>:paper.title}</h3><p>{parts.map(t=>labNames.includes(t)?<span class="lab-author">{t}</span>:t)}</p></div>
   {paper.url?<a class="paper-link" href={paper.url} target="_blank" rel="noopener noreferrer" aria-label={`Open paper: ${paper.title}`} title="Open paper">↗</a>:<span aria-hidden="true"></span>}
 </article>

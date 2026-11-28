@@ -1,5 +1,21 @@
 [
   {
+    "id": "j-21",
+    "title": "Stochastic Memristor Array with Level-Shifting Interpolation ADC Architecture for Hardware Random Noise Generator in Advanced Intelligence Systems",
+    "citation": "\"Stochastic Memristor Array with Level-Shifting Interpolation ADC Architecture for Hardware Random Noise Generator in Advanced Intelligence Systems\", Ui Do Ji, Jaeyoon Lee, Inho Jang, Hyeonwoo Kim, Namju Kim, Min-Jae Seo*, and Byung Chul Jang*, Advanced Science, accepted for publication, 2026.",
+    "details": "Ui Do Ji, Jaeyoon Lee, Inho Jang, Hyeonwoo Kim, Namju Kim, Min-Jae Seo*, and Byung Chul Jang*, Advanced Science, accepted for publication, 2026.",
+    "year": 2026,
+    "kind": "Journal",
+    "status": "Accepted",
+    "venue": "Advanced Science",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Jaeyoon Lee",
+      "Inho Jang",
+      "Hyeonwoo Kim"
+    ]
+  },
+  {
     "id": "j-01",
     "title": "A 0.2-mW 250-kHz-BW Fully Dynamic kT/C Noise-Shaping Discrete-Time Delta-Sigma Modulator with SAR-Assisted Input Feedforward and Digital Noise Coupling",
     "citation": "\"A 0.2-mW 250-kHz-BW Fully Dynamic kT/C Noise-Shaping Discrete-Time Delta-Sigma Modulator with SAR-Assisted Input Feedforward and Digital Noise Coupling\", Y.-H. Moon, K.-W. Park, Krishnakanth R, K. Kim, M. Kwon, M.-J. Seo*, and S.-T. Ryu*, IEEE J. Solid-State Circuits, accepted for publication, 2026.",
@@ -21,7 +37,12 @@
     "status": "Accepted",
     "venue": "JSTS",
     "source": "https://mcas.uos.ac.kr/publications/journal-conference",
-    "pendingDoi": "10.5573/JSTS.2026.26.6.458"
+    "pendingDoi": "10.5573/JSTS.2026.26.6.458",
+    "labAuthors": [
+      "Jiwon Seo",
+      "Jaeyoon Lee",
+      "Heejun Kang"
+    ]
   },
   {
     "id": "j-03",
@@ -44,7 +65,10 @@
     "status": "Published",
     "venue": "Advanced Science",
     "source": "https://mcas.uos.ac.kr/publications/journal-conference",
-    "url": "https://doi.org/10.1002/advs.202501926"
+    "url": "https://doi.org/10.1002/advs.202501926",
+    "labAuthors": [
+      "J.-W. Seo"
+    ]
   },
   {
     "id": "j-05",
@@ -237,6 +261,79 @@
     "venue": "JSSC",
     "source": "https://mcas.uos.ac.kr/publications/journal-conference",
     "url": "https://doi.org/10.1109/jssc.2016.2563780"
+  },
+  {
+    "id": "c-31",
+    "title": "Hierarchical Two-Rank Track-and-Hold Front-End with LVDS-Fed Clock Generation for a Massively Interleaved SAR ADC",
+    "citation": "\"Hierarchical Two-Rank Track-and-Hold Front-End with LVDS-Fed Clock Generation for a Massively Interleaved SAR ADC\", Hyeongjun Kim, Jaeyoon Lee, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "details": "Hyeongjun Kim, Jaeyoon Lee, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "year": 2027,
+    "kind": "Conference",
+    "status": "Accepted",
+    "venue": "ICEIC",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Hyeongjun Kim",
+      "Jaeyoon Lee"
+    ]
+  },
+  {
+    "id": "c-32",
+    "title": "Monte Carlo Evaluation of Coarse-Fine Resistor-String Segmentation for Mismatch-Tolerant Resistive DACs",
+    "citation": "\"Monte Carlo Evaluation of Coarse-Fine Resistor-String Segmentation for Mismatch-Tolerant Resistive DACs\", Hyeonwoo Kim, Seungbin Lee, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "details": "Hyeonwoo Kim, Seungbin Lee, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "year": 2027,
+    "kind": "Conference",
+    "status": "Accepted",
+    "venue": "ICEIC",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Hyeonwoo Kim",
+      "Seungbin Lee"
+    ]
+  },
+  {
+    "id": "c-33",
+    "title": "Delay- and IR-Drop-Aware Array Layout for a Multi-GS/s Time-Interleaved Current-Steering DAC",
+    "citation": "\"Delay- and IR-Drop-Aware Array Layout for a Multi-GS/s Time-Interleaved Current-Steering DAC\", Inho Jang, Junseong Kim, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "details": "Inho Jang, Junseong Kim, and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "year": 2027,
+    "kind": "Conference",
+    "status": "Accepted",
+    "venue": "ICEIC",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Inho Jang",
+      "Junseong Kim"
+    ]
+  },
+  {
+    "id": "c-34",
+    "title": "Resolution, Timing, and Noise Requirements of an ADC for Equivalent-Time Eye Reconstruction in Ultra-High-Speed PAM-N Wireline Links",
+    "citation": "\"Resolution, Timing, and Noise Requirements of an ADC for Equivalent-Time Eye Reconstruction in Ultra-High-Speed PAM-N Wireline Links\", Uhnsuk Lee and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "details": "Uhnsuk Lee and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "year": 2027,
+    "kind": "Conference",
+    "status": "Accepted",
+    "venue": "ICEIC",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Uhnsuk Lee"
+    ]
+  },
+  {
+    "id": "c-35",
+    "title": "Impact of Tree-Structured Parzen Estimator Tuning on the Convergence of an Actor-Critic Agent in a Polynomial-Fitting Benchmark",
+    "citation": "\"Impact of Tree-Structured Parzen Estimator Tuning on the Convergence of an Actor-Critic Agent in a Polynomial-Fitting Benchmark\", Giseong Han and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "details": "Giseong Han and Min-Jae Seo*, International Conference on Electronics, Information, and Communication (ICEIC), accepted for publication, 2027.",
+    "year": 2027,
+    "kind": "Conference",
+    "status": "Accepted",
+    "venue": "ICEIC",
+    "source": "https://mcas.uos.ac.kr/publications/journal-conference",
+    "labAuthors": [
+      "Giseong Han"
+    ]
   },
   {
     "id": "c-21",

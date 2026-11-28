@@ -16,7 +16,7 @@
 @media(max-width:1050px){.container,.header-inner{width:calc(100% - 64px)}#primary-nav{gap:17px;font-size:11px}#primary-nav .nav-contact{margin-left:0}.header-inner{gap:20px}.hero-main{min-height:600px;gap:0}.hero h1{font-size:60px}.chip-stage{height:430px}.chip-tile-a{height:190px;top:130px}.chip-tile-b,.chip-tile-c{height:140px}.research-layout{gap:40px}.intro-grid{gap:50px}.professor-intro{gap:45px}.people-grid{grid-template-columns:repeat(3,1fr)}.contact-grid{gap:45px}}
 .hero-uos{display:inline-block;opacity:.92;transition:opacity .2s}.hero-uos:hover{opacity:1}.hero-uos img{height:24px;width:auto;display:block}.footer-uos{display:inline-block;margin-top:22px;opacity:.85}.footer-uos img{height:18px;width:auto;display:block}
 @media(max-width:800px){.hero-uos img{height:18px}}
-.paper-title-link{transition:color .2s}.paper-title-link:hover{color:#2b5d99}
+.lab-author{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px;color:#33465c;font-weight:500}.paper-title-link{transition:color .2s}.paper-title-link:hover{color:#2b5d99}
 .prep-list{margin-top:26px;border-bottom:1px solid var(--line)}
 .research-figure .chip-photo{width:100%;height:auto;margin:auto;display:block;box-shadow:10px 14px 0 #d3dce6}.feature-chip img{width:100%;height:auto;display:block}
 .person-noimg{width:100%;aspect-ratio:4/4.7;background:#e1e7ed;display:grid;place-items:center;font-size:44px;font-weight:700;color:#9aa8b8;letter-spacing:-.02em}
